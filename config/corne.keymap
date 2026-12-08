@@ -29,6 +29,29 @@
         };
     };
 
+    macros {
+        bt_0: bt_0 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&bt BT_SEL 0>, <&bt BT_DISC 1>, <&bt BT_DISC 2>, <&bt BT_DISC 3>;
+        };
+        bt_1: bt_1 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&bt BT_SEL 1>, <&bt BT_DISC 0>, <&bt BT_DISC 2>, <&bt BT_DISC 3>;
+        };
+        bt_2: bt_2 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&bt BT_SEL 2>, <&bt BT_DISC 0>, <&bt BT_DISC 1>, <&bt BT_DISC 3>;
+        };
+        bt_3: bt_3 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&bt BT_SEL 3>, <&bt BT_DISC 0>, <&bt BT_DISC 1>, <&bt BT_DISC 2>;
+        };
+    };
+
     behaviors {
         /* 針對許氏注音最佳化的 Home Row Mods（防高速連打聲調誤觸修飾鍵） */
         hml: home_row_mod_left {
@@ -92,10 +115,10 @@
         adj_layer {
             display-name = "ADJ";
             bindings = <
-                &bt BT_CLR  &bt BT_SEL 3  &bt BT_SEL 2  &bt BT_SEL 1  &bt BT_SEL 0    &kp LC(LA(DEL))  &none         &kp C_MUTE    &kp C_VOL_DN  &kp C_VOL_UP
-                &none       &none         &none         &none         &none           &kp C_BRI_UP     &kp C_BRI_DN  &kp C_PREV    &kp C_PP      &kp C_NEXT
-                &none       &none         &none         &none         &none           &none            &none         &none         &none         &none
-                                          &trans        &trans        &trans          &trans           &trans        &trans
+                &bt BT_CLR  &bt_3  &bt_2   &bt_1   &bt_0     &kp LC(LA(DEL))  &none         &kp C_MUTE    &kp C_VOL_DN  &kp C_VOL_UP
+                &none       &none  &none   &none   &none     &kp C_BRI_UP     &kp C_BRI_DN  &kp C_PREV    &kp C_PP      &kp C_NEXT
+                &none       &none  &none   &none   &none     &none            &none         &none         &none         &none
+                                   &trans  &trans  &trans    &trans           &trans        &trans
             >;
         };
     };
