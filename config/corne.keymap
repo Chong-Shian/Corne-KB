@@ -50,12 +50,12 @@
             #binding-cells = <0>;
             bindings = <&bt BT_SEL 3>, <&bt BT_DISC 4>, <&bt BT_DISC 5>, <&bt BT_DISC 0>, <&bt BT_DISC 1>, <&bt BT_DISC 2>;
         };
-        bt_3: bt_4 {
+        bt_4: bt_4 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&bt BT_SEL 4>, <&bt BT_DISC 5>, <&bt BT_DISC 0>, <&bt BT_DISC 1>, <&bt BT_DISC 2>, <&bt BT_DISC 3>;
         };
-        bt_3: bt_5 {
+        bt_5: bt_5 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&bt BT_SEL 5>, <&bt BT_DISC 0>, <&bt BT_DISC 1>, <&bt BT_DISC 2>, <&bt BT_DISC 3>, <&bt BT_DISC 4>;
