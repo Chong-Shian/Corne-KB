@@ -147,7 +147,7 @@
                 &kp TILDE  &kp UNDER  &kp PIPE  &none     &none        &none      &none     &kp SQT    &kp DQT    &kp QMARK
                                       &trans    &trans    &trans       &trans     &trans    &trans
             >;
-
+        };
 
         /* Layer 5: 系統與藍牙控制層 */
         adj_layer {
